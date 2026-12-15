@@ -1,0 +1,37 @@
+.pitch {
+  position: relative;
+  width: 900px;
+  height: 500px;
+  margin: 15px auto;
+  background: url(./image/field.jpg) center / 100% 100% no-repeat;
+  box-sizing: border-box;
+
+  &__center-line,
+  &__center-circle,
+  &__gate {
+    display: none;
+  }
+
+  &__player {
+    position: absolute;
+    background-color: $blue;
+    color: white;
+    border: 2px solid $gold;
+    border-radius: 20px;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+  }
+}
+
+.match {
+  margin-bottom: 40px;
+
+  &__title {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 5px;
+  }
+}

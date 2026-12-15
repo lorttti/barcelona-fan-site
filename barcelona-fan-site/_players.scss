@@ -1,0 +1,21 @@
+.players-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+
+  th {
+    background-color: $blue;
+    color: white;
+    padding: 10px;
+    text-align: left;
+  }
+
+  td {
+    padding: 10px;
+    border: 1px solid #ccc;
+  }
+
+  tr:nth-child(even) {
+    background-color: #f7f7f7;
+  }
+}

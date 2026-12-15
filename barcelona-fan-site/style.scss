@@ -1,0 +1,77 @@
+$blue:  #004d98;
+$red:   #a50044;
+$gold:  #edbb00;
+$green: #2e8b57;
+$dark:  #1a2436;
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #222;
+}
+
+.container {
+  width: 960px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+.header {
+  background-color: $blue;
+  color: white;
+  padding: 15px 30px;
+  border-bottom: 4px solid $red;
+
+  &__title {
+    margin: 0;
+    font-size: 24px;
+  }
+
+  &__menu {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+  }
+
+  &__menu-item {
+    display: inline-block;
+    margin-right: 20px;
+  }
+
+  &__menu-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+    &:hover {
+      color: $gold;
+      text-decoration: underline;
+    }
+  }
+}
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  color: #666;
+  font-size: 14px;
+
+  &__text {
+    margin: 0;
+  }
+}
+
+.section-title {
+  color: $blue;
+  border-bottom: 2px solid $red;
+  padding-bottom: 5px;
+  margin-top: 30px;
+}
+
+@import "banner";
+@import "news";
+@import "match";
+@import "players";
